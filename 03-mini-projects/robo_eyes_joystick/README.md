@@ -17,4 +17,4 @@
 
 ## Catatan / Hasil
 - Tombol D5–D8 pakai internal pull-up otomatis dari library Pololu.
-- ![Hasil di Breadboard](assets/hasil.jpg)
+- ![Hasil di Breadboard](assets/hasil.png)
