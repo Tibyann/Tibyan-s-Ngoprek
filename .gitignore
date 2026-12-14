@@ -1,0 +1,21 @@
+# File rahasia (WiFi SSID / password)
+arduino_secrets.h
+secrets.h
+.env
+
+# Hasil kompilasi & sampah Arduino / C++
+build/
+*.hex
+*.bin
+*.elf
+*.o
+*.d
+*.bak
+
+# File mentah capture PulseView (ukurannya gede)
+*.sr
+
+# Sampah Windows & Editor
+Thumbs.db
+Desktop.ini
+.vscode/
